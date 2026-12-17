@@ -1,0 +1,1 @@
+# FreeCAD Thumbnailer Setup Script
